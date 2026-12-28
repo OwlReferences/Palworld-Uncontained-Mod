@@ -6,6 +6,8 @@
 
 <p align="center">By <b>OwlReferences</b> (<b>Dymonlord</b> on Steam)</p>
 
+<p align="center"><a href="https://www.youtube.com/watch?v=uER4-DvkDXI"><b>Watch the trailer on YouTube</b></a></p>
+
 After the calamity, a research group called the Underground retreated to a secret facility to fight it their own way. Years of failure led to radical experiments with...interesting results.
 
 Now their unfinished pals are loose. They're rare, they're dangerous, and perhaps you can tame them. 20 new passives, 5 new skins, new items and buildings, and 1 rather incompetent secret organization. Explore what Palworld Uncontained has to offer.

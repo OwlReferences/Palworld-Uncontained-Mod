@@ -1,0 +1,16 @@
+{
+  "DT_SkillNameText": {
+    "MURK_Murk1_NAME": "Unraveling",
+    "MURK_Murk2_NAME": "Restless",
+    "MURK_Murk3_NAME": "Reaving",
+    "MURK_Murk4_NAME": "Woven",
+    "MURK_Murk5_NAME": "Void Brood"
+  },
+  "DT_SkillDescText": {
+    "MURK_Murk1_DESC": "Note 33: Subject strikes harder as its structure fails. No observed healing.\n───────────────────────────\nAttack <NumBlue_13>+</>{EffectValue1}<NumBlue_13>%</>\nPal Auto Health Regeneration Rate {EffectValue2}<NumRed_13>%</>",
+    "MURK_Murk2_DESC": "Note 41: Subject never stills, doesn’t rest. Suspected that stopping would let it fall apart.\n───────────────────────────\nWork Speed <NumBlue_13>+</>{EffectValue1}<NumBlue_13>%</>\nMovement Speed <NumBlue_13>+</>{EffectValue2}<NumBlue_13>%</>\nPal Auto Health Regeneration Rate {EffectValue3}<NumRed_13>%</>",
+    "MURK_Murk3_DESC": "Note 77: Subject seems to be mending itself with its enemies.\n───────────────────────────\nPal Auto Health Regeneration Rate {EffectValue1}<NumRed_13>%</>\nAbsorbs {EffectValue2}% of damage dealt and restores Health.\nAttack <NumBlue_13>+</>{EffectValue3}<NumBlue_13>%</>",
+    "MURK_Murk4_DESC": "Note 82: Subject stitches itself back together. We still don’t know how.\n───────────────────────────\nPal Auto Health Regeneration Rate <NumBlue_13>+</>{EffectValue1}<NumBlue_13>%</>\nDefense <NumBlue_13>+</>{EffectValue2}<NumBlue_13>%</>",
+    "MURK_Murk5_DESC": "Note 98: Subject unstable on its own, strangely stabilized around eggs.\n───────────────────────────\nPal Auto Health Regeneration Rate {EffectValue1}<NumRed_13>%</>\nWhile at a base, increases Pal Egg production speed by <NumBlue_13>+</>{EffectValue2}<NumBlue_13>%</> and\nincubation speed by <NumBlue_13>+</>{EffectValue3}<NumBlue_13>%</> for Pals assigned to a Breeding Farm."
+  }
+}

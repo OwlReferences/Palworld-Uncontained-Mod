@@ -1,0 +1,17 @@
+[
+  {
+    "Type": "MonoNPC",
+    "NPCID": "UNC_Researcher",
+    "Level": 50,
+    "Location": {
+      "X": -260619.8,
+      "Y": 175911.4,
+      "Z": 5047.4
+    },
+    "Rotation": {
+      "Pitch": 0.0,
+      "Yaw": 160.1,
+      "Roll": 0.0
+    }
+  }
+]

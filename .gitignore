@@ -1,0 +1,6 @@
+# Written by the mod while the game runs
+*.log
+
+# Too big for the repository: these go in the Releases download
+*.pak
+*.zip

@@ -1,0 +1,16 @@
+{
+  "DT_SkillNameText": {
+    "VIBRANT_Vibrant1_NAME": "Thriving",
+    "VIBRANT_Vibrant2_NAME": "Carefree",
+    "VIBRANT_Vibrant3_NAME": "Cool",
+    "VIBRANT_Vibrant4_NAME": "Deep",
+    "VIBRANT_Vibrant5_NAME": "Wild"
+  },
+  "DT_SkillDescText": {
+    "VIBRANT_Vibrant1_DESC": "Note 206: We have fixed the stability issues. Subject observed to be flourishing.\n───────────────────────────\nAttack <NumBlue_13>+</>{EffectValue1}<NumBlue_13>%</>\nDefense <NumBlue_13>+</>{EffectValue2}<NumBlue_13>%</>\nWork Speed <NumBlue_13>+</>{EffectValue3}<NumBlue_13>%</>\nMovement Speed <NumBlue_13>+</>{EffectValue4}<NumBlue_13>%</>",
+    "VIBRANT_Vibrant2_DESC": "Note 240: Unclear whether subject even wants food or any external stimulus at all.\n───────────────────────────\nAttack {EffectValue1}<NumRed_13>%</>\nHunger decreases <NumBlue_13>+30.0%</> slower.\nSAN drops <NumBlue_13>+30.0%</> slower.",
+    "VIBRANT_Vibrant3_DESC": "Note 259: Subject releases bursts of particular elements. Why these?\n───────────────────────────\nNeutral Attack Damage Increase {EffectValue1}%\nIce Attack Damage Increase {EffectValue2}%\nWater Attack Damage Increase {EffectValue3}%",
+    "VIBRANT_Vibrant4_DESC": "Note 260: Tweaking genetic conditions gave different results. Confusing.\n───────────────────────────\nDark Attack Damage Increase {EffectValue1}%\nFire Attack Damage Increase {EffectValue2}%\nEarth Attack Damage Increase {EffectValue3}%",
+    "VIBRANT_Vibrant5_DESC": "Note 261: We figured it out.\n───────────────────────────\nDragon Attack Damage Increase {EffectValue1}%\nGrass Attack Damage Increase {EffectValue2}%\nElectric Attack Damage Increase {EffectValue3}%"
+  }
+}

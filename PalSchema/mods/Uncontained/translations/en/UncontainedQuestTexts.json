@@ -1,0 +1,37 @@
+{
+  "DT_UI_Common_Text": {
+    "UNC_QUEST_TITLE_ContainmentBreach": "Containment Breach",
+    "UNC_QUEST_DESC_ContainmentBreach": "Collect one of each type of Pal that breached the Underground lab's containment. (Uncontained)"
+  },
+  "DT_NpcTalkText": {
+    "UNC_RESEARCHER_TOWER": "I've heard rumors about someone challenging the towers.\nPerhaps they could help....No, it can't be you...",
+    "UNC_RESEARCHER_OFFER_1": "Those passives our researchers engineered...they don't pass down very well,\neven with the most delicious cakes. Something about genetics and such...\nwe could only ever breed a single passive down.",
+    "UNC_RESEARCHER_OFFER_2": "There was a theory though, that maybe you could collide the pals together...",
+    "UNC_RESEARCHER_YES": "Yeah, we didn't ask if we 'should' either.\nI'm thinking we're more alike every day, pal tamer.",
+    "UNC_RESEARCHER_NO": "Sensible, but your ambition pales compared to ours.",
+    "UNC_RESEARCHER_OPEN": "Haven't figured out the collider yet? In your own time...",
+    "UNC_RESEARCHER_DONE": "You built one huh? The Underground postulated that you could use it to\ncreate the ultimate Pal, one with all the best attributes of the others.",
+    "UNC_BREACH_OFFER_1": "So, the rumors were true. Listen, the Underground is working to defeat\nthe Calamity our own way, so we don't need you.",
+    "UNC_BREACH_OFFER_2": "We've come farther than Auri has on her quest for some human that will\nnever appear.",
+    "UNC_BREACH_OFFER_3": "What? It doesn't matter that our experiments got out.\nIf you're so strong, why don't you try taming them?",
+    "UNC_BREACH_YES": "There are four kinds: Negative pals just barely holding together.\nUnnaturally vibrant pals shimmering. Chromed pals with boosted defense,\nand astral pals, a tricky bunch.",
+    "UNC_BREACH_NO": "I thought not. We couldn't tame them either.",
+    "UNC_BREACH_MURK": "We call this one Inverted.\nOur first success. We never could fully stabilize them.\nAnd yet, here it is.",
+    "UNC_BREACH_VIBRANT": "A Vibrant pal.\nA pal infused with more of itself reaches higher. That was the theory.",
+    "UNC_BREACH_FAERIE": "This one's Astral-tinged, wouldn't you say?\nCareful. We gave these a few tricks, and they learned the rest themselves.",
+    "UNC_BREACH_CHROMATIC": "So you found a Chromatic pal.\nMore than a tint of metal was required to make them this strong.",
+    "UNC_BREACH_ALL": "Look at that. Maybe there's something about you after all.\nWe're not counting on it, though.\nThese four...they are just the beginning.",
+    "UNC_BREACH_REWARD": "I suppose you should be compensated for collecting those.",
+    "UNC_BREACH_LOOKING_0": "Did you find another one?\nKeep an eye out for the fruits of our research.\n(Shown so far: 0 of 4)",
+    "UNC_BREACH_LOOKING_1": "Did you find another one?\nKeep an eye out for the fruits of our research.\n(Shown so far: 1 of 4)",
+    "UNC_BREACH_LOOKING_2": "Did you find another one?\nKeep an eye out for the fruits of our research.\n(Shown so far: 2 of 4)",
+    "UNC_BREACH_LOOKING_3": "Did you find another one?\nKeep an eye out for the fruits of our research.\n(Shown so far: 3 of 4)",
+    "UNC_FOUR_LOOKING": "No ultimate pal? I'm not holding my breath.",
+    "UNC_FOUR_SHOWN_1": "... ... ....\nThat pal is decent. Not that special though.\nI'm sure we could have made a similar one with a little more time.",
+    "UNC_FOUR_SHOWN_2": "I have been informed the Underground wants to meet you.\nI told them it was a waste of time, but it's not my decision.",
+    "UNC_FOUR_AFTER": "Meet me on the coast of Feybreak and I'll escort you.\n(End of Uncontained 0.1.0) Look for future updates.",
+    "UNC_FOUR_TASK": "We were unable to accomplish it, so I doubt you can.",
+    "UNC_FOUR_SHOWN_3": "It's the first time in centuries we've allowed an outsider in.\nYou should feel honored.",
+    "UNC_FOUR_SHOWN_4": "Meet me on the coast of Feybreak and I'll escort you.\n(End of Uncontained 0.1.0) Look for future updates."
+  }
+}

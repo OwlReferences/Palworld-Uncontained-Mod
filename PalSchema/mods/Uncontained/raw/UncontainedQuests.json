@@ -1,0 +1,74 @@
+{
+  "DT_PalQuestData": {
+    "UNC_ContainmentBreach": {
+      "QuestType": "EPalQuestType::Sub",
+      "QuestData": "/Game/Mods/UncontainedQuest/BP_UNC_Quest_ContainmentBreach_2.BP_UNC_Quest_ContainmentBreach_2_C",
+      "bReorderable": false
+    },
+    "UNC_Breach_Murk": {
+      "QuestType": "EPalQuestType::Hidden",
+      "QuestData": "/Game/Mods/UncontainedQuest/BP_UNC_Quest_Breach_Murk.BP_UNC_Quest_Breach_Murk_C",
+      "bReorderable": false
+    },
+    "UNC_Breach_Vibrant": {
+      "QuestType": "EPalQuestType::Hidden",
+      "QuestData": "/Game/Mods/UncontainedQuest/BP_UNC_Quest_Breach_Vibrant.BP_UNC_Quest_Breach_Vibrant_C",
+      "bReorderable": false
+    },
+    "UNC_Breach_Chromatic": {
+      "QuestType": "EPalQuestType::Hidden",
+      "QuestData": "/Game/Mods/UncontainedQuest/BP_UNC_Quest_Breach_Chromatic.BP_UNC_Quest_Breach_Chromatic_C",
+      "bReorderable": false
+    },
+    "UNC_Breach_Faerie": {
+      "QuestType": "EPalQuestType::Hidden",
+      "QuestData": "/Game/Mods/UncontainedQuest/BP_UNC_Quest_Breach_Faerie.BP_UNC_Quest_Breach_Faerie_C",
+      "bReorderable": false
+    },
+    "UNC_Four_Murk": {
+      "QuestType": "EPalQuestType::Hidden",
+      "QuestData": "/Game/Mods/UncontainedQuest/BP_UNC_Quest_Four_Murk.BP_UNC_Quest_Four_Murk_C",
+      "bReorderable": false
+    },
+    "UNC_Four_Vibrant": {
+      "QuestType": "EPalQuestType::Hidden",
+      "QuestData": "/Game/Mods/UncontainedQuest/BP_UNC_Quest_Four_Vibrant.BP_UNC_Quest_Four_Vibrant_C",
+      "bReorderable": false
+    },
+    "UNC_Four_Chromatic": {
+      "QuestType": "EPalQuestType::Hidden",
+      "QuestData": "/Game/Mods/UncontainedQuest/BP_UNC_Quest_Four_Chromatic.BP_UNC_Quest_Four_Chromatic_C",
+      "bReorderable": false
+    },
+    "UNC_Four_Faerie": {
+      "QuestType": "EPalQuestType::Hidden",
+      "QuestData": "/Game/Mods/UncontainedQuest/BP_UNC_Quest_Four_Faerie.BP_UNC_Quest_Four_Faerie_C",
+      "bReorderable": false
+    },
+    "UNC_Breach_Reward": {
+      "QuestType": "EPalQuestType::Hidden",
+      "QuestData": "/Game/Mods/UncontainedQuest/BP_UNC_Quest_Breach_Reward.BP_UNC_Quest_Breach_Reward_C",
+      "bReorderable": false
+    },
+    "UNC_Breach_Built": {
+      "QuestType": "EPalQuestType::Hidden",
+      "QuestData": "/Game/Mods/UncontainedQuest/BP_UNC_Quest_Breach_Built.BP_UNC_Quest_Breach_Built_C",
+      "bReorderable": false
+    }
+  },
+  "DT_NPCTalkFlow": {
+    "UNC_Researcher": {
+      "SoftTalkFlowAsset": "/Game/Mods/UncontainedQuest/FABP_UNC_Researcher_2.FABP_UNC_Researcher_2"
+    }
+  },
+  "DT_PalQuestLocationData": {
+    "UNC_Researcher": {
+      "Position": {
+        "X": -260619.8,
+        "Y": 175911.4,
+        "Z": 5047.4
+      },
+      "Range": -1.0
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "DT_TalentUpItem": {
+    "UNC_Overfruit_HP": {
+      "TalentType": "EPalTalentType::HP",
+      "addValue": 5
+    },
+    "UNC_Overfruit_Attack": {
+      "TalentType": "EPalTalentType::Attack",
+      "addValue": 5
+    },
+    "UNC_Overfruit_Defense": {
+      "TalentType": "EPalTalentType::Defense",
+      "addValue": 5
+    }
+  }
+}

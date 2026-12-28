@@ -1,0 +1,48 @@
+{
+  "UNC_Combinator": {
+    "Name": "Pal Collider",
+    "Description": "Destructively combines two of your pals into one new pal.",
+    "BlueprintClassName": "BP_BuildObject_OperatingTable",
+    "BlueprintClassSoft": "/Game/Pal/Blueprint/MapObject/BuildObject/BP_BuildObject_OperatingTable.BP_BuildObject_OperatingTable_C",
+    "IconTexture": "$resource/Uncontained/T_PalCollider_Icon_Uncontained",
+    "MaterialType": "Stone",
+    "MaterialSubType": "Stone",
+    "Hp": 20000,
+    "Defense": 4,
+    "Hp_PVP": 20000,
+    "Defense_PVP": 6,
+    "bBelongToBaseCamp": true,
+    "bShowHPGauge": true,
+    "BuildingData": {
+      "TypeA": "Pal",
+      "TypeB": "Pal_Modify",
+      "TypeUIDisplay": "PalTraining",
+      "SortId": 1120023,
+      "Rank": 1,
+      "RequiredBuildWorkAmount": 100000.0,
+      "AssetValue": 1,
+      "BuildExpRate": 1.0,
+      "Material1_Id": "StealIngot",
+      "Material1_Count": 20,
+      "Material2_Id": "Computer",
+      "Material2_Count": 3,
+      "Material3_Id": "Cement",
+      "Material3_Count": 10,
+      "Material4_Id": "Pal_crystal_S",
+      "Material4_Count": 50,
+      "bIsInstallOnlyHubAround": true,
+      "bIsProhibitedInRaidBossArea": true
+    },
+    "Technology": {
+      "Name": "Pal Collider",
+      "Description": "Destructively combines two of your pals into one new pal.",
+      "UnlockBuildObjects": [
+        "UNC_Combinator"
+      ],
+      "IconName": "UNC_Combinator",
+      "IsBossTechnology": false,
+      "LevelCap": 52,
+      "Cost": 3
+    }
+  }
+}

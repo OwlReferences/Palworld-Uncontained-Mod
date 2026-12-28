@@ -1,0 +1,16 @@
+{
+  "DT_SkillNameText": {
+    "FAERIE_Faerie1_NAME": "Unhindered",
+    "FAERIE_Faerie2_NAME": "Starfire",
+    "FAERIE_Faerie3_NAME": "Tide Skipper",
+    "FAERIE_Faerie4_NAME": "Orbiting",
+    "FAERIE_Faerie5_NAME": "Earthbound"
+  },
+  "DT_SkillDescText": {
+    "FAERIE_Faerie1_DESC": "Note 302: The new program produces mobile subjects.\n───────────────────────────\nActive skill cooldown reduction {EffectValue1}%\nMounted Jump Count <NumBlue_13>+2</>",
+    "FAERIE_Faerie2_DESC": "Note 323: Subject embodies a type of serenity.\n───────────────────────────\nActive skill cooldown reduction {EffectValue1}%\nAttack <NumBlue_13>+</>{EffectValue2}<NumBlue_13>%</>",
+    "FAERIE_Faerie3_DESC": "Note 350: Affinity on this subject is stronger than others in the program.\n───────────────────────────\nActive skill cooldown reduction {EffectValue1}%\nMovement Speed on water <NumBlue_13>+</>{EffectValue2}<NumBlue_13>%</>\nWater Damage Reduction {EffectValue3}%",
+    "FAERIE_Faerie4_DESC": "Note 367: Subject continues to elude the assistants. Recommending further training.\n───────────────────────────\nActive skill cooldown reduction {EffectValue1}%\nMovement Speed <NumBlue_13>+</>{EffectValue2}<NumBlue_13>%</>",
+    "FAERIE_Faerie5_DESC": "Note 583: Subject exhibits reduced urge to harass staff. Leadership asks whether this can be replicated.\n───────────────────────────\nActive skill cooldown extension {EffectValue1}%\nWork Speed <NumBlue_13>+</>{EffectValue2}<NumBlue_13>%</>"
+  }
+}

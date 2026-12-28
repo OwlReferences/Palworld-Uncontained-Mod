@@ -1,0 +1,16 @@
+{
+  "DT_SkillNameText": {
+    "CHROME_Chrome1_NAME": "Plating",
+    "CHROME_Chrome2_NAME": "Sealed Alloy",
+    "CHROME_Chrome3_NAME": "Inert",
+    "CHROME_Chrome4_NAME": "Ironworker",
+    "CHROME_Chrome5_NAME": "Featherweight"
+  },
+  "DT_SkillDescText": {
+    "CHROME_Chrome1_DESC": "Note 443: Subject defense ideal, if only we could move it.\n───────────────────────────\n<Status_Up>Immune</> to Flinch\n<Status_Up>Immune</> to Knockback\n<Status_Up>Immune</> to Explosion Damage\nDefense <NumBlue_13>+</>{EffectValue4}<NumBlue_13>%</>",
+    "CHROME_Chrome2_DESC": "Note 412: Subject seems unfazeable. Promising....\n───────────────────────────\n<Status_Up>Immune</> to Flinch\n<Status_Up>Immune</> to Poison Damage\n<Status_Up>Immune</> to Burn Damage\nAttack <NumBlue_13>+</>{EffectValue4}<NumBlue_13>%</>",
+    "CHROME_Chrome3_DESC": "Note 415: Subject responds mildly to certain stimuli.\n───────────────────────────\n<Status_Up>Immune</> to Flinch\nDragon Damage Reduction {EffectValue2}%\nDark Damage Reduction {EffectValue3}%\nNeutral Damage Reduction {EffectValue4}%",
+    "CHROME_Chrome4_DESC": "Note 488: Subject proves useful with reduced resource dependence.\n───────────────────────────\n<Status_Up>Immune</> to Flinch\nWork Speed <NumBlue_13>+</>{EffectValue2}<NumBlue_13>%</>\nHunger decreases <NumBlue_13>+30.0%</> slower.",
+    "CHROME_Chrome5_DESC": "Note 640: This subject is not well-understood.\n───────────────────────────\n<Status_Up>Immune</> to Flinch\nMovement Speed <NumBlue_13>+</>{EffectValue2}<NumBlue_13>%</>\nMax Stamina <NumBlue_13>+</>{EffectValue3}<NumBlue_13>%</>\n*This effect is only valid for rideable Pals."
+  }
+}

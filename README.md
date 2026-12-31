@@ -6,7 +6,7 @@
 
 <p align="center">By <b>OwlReferences</b> (<b>Dymonlord</b> on Steam)</p>
 
-<p align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3864734793"><b>Steam Workshop</b></a> · <a href="https://www.youtube.com/watch?v=uER4-DvkDXI"><b>Watch the trailer on YouTube</b></a></p>
+<p align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3864734793"><b>Steam Workshop</b></a> (coming soon) · <a href="https://www.youtube.com/watch?v=uER4-DvkDXI"><b>Watch the trailer on YouTube</b></a></p>
 
 After the calamity, a research group called the Underground retreated to a secret facility to fight it their own way. Years of failure led to radical experiments with...interesting results.
 
@@ -104,6 +104,8 @@ Uncontained pals drop overfruits when they are defeated or caught. Overfruits ra
 An egg can inherit only one Uncontained passive, and it may be a different passive of the same type.
 
 ## Steam Workshop
+
+The Workshop version is coming soon. Until its [page](https://steamcommunity.com/sharedfiles/filedetails/?id=3864734793) is live, use the [manual installation](#manual-installation). Once it is:
 
 **Back up your save first.** Uncontained adds passives, items, quests, and a building to your world, so a save that contains them may not load properly without the mod.
 

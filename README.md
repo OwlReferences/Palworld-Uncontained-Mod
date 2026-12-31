@@ -6,13 +6,13 @@
 
 <p align="center">By <b>OwlReferences</b> (<b>Dymonlord</b> on Steam)</p>
 
-<p align="center"><a href="https://www.youtube.com/watch?v=uER4-DvkDXI"><b>Watch the trailer on YouTube</b></a></p>
+<p align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3864734793"><b>Steam Workshop</b></a> · <a href="https://www.youtube.com/watch?v=uER4-DvkDXI"><b>Watch the trailer on YouTube</b></a></p>
 
 After the calamity, a research group called the Underground retreated to a secret facility to fight it their own way. Years of failure led to radical experiments with...interesting results.
 
 Now their unfinished pals are loose. They're rare, they're dangerous, and perhaps you can tame them. 20 new passives, 5 new skins, new items and buildings, and 1 rather incompetent secret organization. Explore what Palworld Uncontained has to offer.
 
-**Contents:** [Requirements](#requirements) · [Uncontained pal types](#uncontained-pal-types) · [Custom passive list](#custom-passive-list) · [Gameplay](#gameplay) · [Manual installation](#manual-installation) · [Settings](#settings) · [Reporting a problem](#reporting-a-problem)
+**Contents:** [Requirements](#requirements) · [Uncontained pal types](#uncontained-pal-types) · [Custom passive list](#custom-passive-list) · [Gameplay](#gameplay) · [Steam Workshop](#steam-workshop) · [Manual installation](#manual-installation) · [Settings](#settings) · [Reporting a problem](#reporting-a-problem)
 
 ## Requirements
 
@@ -21,6 +21,8 @@ Built on UE4SS and PalSchema. You need:
 - Palworld on PC (Steam)
 - [UE4SS for Palworld](https://github.com/Okaetsu/RE-UE4SS/releases/latest)
 - [PalSchema](https://github.com/Okaetsu/PalSchema/releases/latest) 0.6.73 or newer ([install guide](https://okaetsu.github.io/PalSchema/docs/installation))
+
+These links are for installing by hand. For the Steam Workshop version, use the Workshop versions linked [below](#steam-workshop) instead.
 
 ## Uncontained pal types
 
@@ -101,11 +103,22 @@ Uncontained pals drop overfruits when they are defeated or caught. Overfruits ra
 
 An egg can inherit only one Uncontained passive, and it may be a different passive of the same type.
 
-## Manual installation
-
-These steps, including updating and uninstalling, are for installing the mod by hand. Uncontained is also planned for Nexus Mods and Steam Workshop. If you install it through one of those, update and uninstall it there instead.
+## Steam Workshop
 
 **Back up your save first.** Uncontained adds passives, items, quests, and a building to your world, so a save that contains them may not load properly without the mod.
+
+1. If you installed Uncontained by hand before, [remove that copy](#uninstalling-manually) first.
+2. Subscribe to [Uncontained](https://steamcommunity.com/sharedfiles/filedetails/?id=3864734793), [UE4SS](https://steamcommunity.com/sharedfiles/filedetails/?id=3625223587), and [PalSchema](https://steamcommunity.com/sharedfiles/filedetails/?id=3625280368).
+3. In the game, open **Options**, then **Mod Management**, and enable all three.
+4. Restart the game.
+
+Steam downloads updates for you. Keep a copy of your `settings.lua`, because an update may replace it with the default values.
+
+## Manual installation
+
+These steps, including updating and uninstalling, are for installing the mod by hand. If you use the Steam Workshop version, skip them. Uncontained is also planned for Nexus Mods.
+
+**Back up your save first**, for the same reason as above.
 
 ### Steps
 
@@ -164,13 +177,18 @@ Keep a copy of your `settings.lua` before you extract a new version, because the
 
 Delete the two pak files and the two `Uncontained` folders shown above. Restore the save you backed up if your world no longer loads properly.
 
-### Multiplayer
+## Multiplayer
 
 Every player needs the mod installed, including the host. Dedicated servers haven't been tested yet.
 
 ## Settings
 
-Open `ue4ss/Mods/Uncontained/settings.lua` in a text editor, change a value, and restart the game. In multiplayer, only the host's or server's copy counts.
+Open `settings.lua` in a text editor, change a value, and restart the game. In multiplayer, only the host's or server's copy counts.
+
+The file is in your Palworld folder:
+
+- **Steam Workshop:** `Mods/NativeMods/UE4SS/Mods/UncontainedMod/settings.lua`
+- **Manual installation:** `Pal/Binaries/Win64/ue4ss/Mods/Uncontained/settings.lua`
 
 | Setting | Default | What it does |
 | --- | --- | --- |
@@ -181,7 +199,7 @@ To see Uncontained pals sooner, set `Rarity` to a low number, such as 5. They st
 
 ## Reporting a problem
 
-Open an issue in this repository and attach `ue4ss/Mods/Uncontained/uncontained.log`. The log starts over at each launch, so copy it right after the problem happens. The log from the launch before is kept as `uncontained_previous.log`.
+Open an issue in this repository and attach `uncontained.log`, which is in the same folder as your [settings](#settings) file. The log starts over at each launch, so copy it right after the problem happens. The log from the launch before is kept as `uncontained_previous.log`.
 
 ## Repository contents
 
